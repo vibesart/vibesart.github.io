@@ -1,0 +1,3 @@
+Auto-reply: opsi Kecuali Nomor dan Nomor Tertentu
+Riwayat balasan punya halaman sendiri, bisa dihapus satu per satu atau semua
+Pemberitahuan bila ada versi baru

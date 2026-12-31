@@ -1,0 +1,69 @@
+{
+  "version": "5.1.2",
+  "updatedAt": "2026-12-30T16:31:17+00:00",
+  "classes": {
+    "audioBubble": [
+      "[data-testid$='audio_body']",
+      "._ak49"
+    ],
+    "chatItem": [
+      "#pane-side div[role=\"row\"]"
+    ],
+    "composerContainer": [
+      "[data-testid='compose-box'] [tabindex='-1']"
+    ],
+    "contactPhotos": [
+      "._ak8h img",
+      "header img",
+      "[data-testid='cell-frame-container'] img",
+      "[data-testid='group-chat-profile-picture'] img"
+    ],
+    "container": [
+      ".two > div:nth-child(6)"
+    ],
+    "messageComposerInput": [
+      "[data-testid='conversation-compose-box-input']"
+    ],
+    "conversationMessages": [
+      "[data-testid='conversation-panel-messages'] [data-testid^='conv-msg']"
+    ],
+    "incomingMessageContainer": [
+      "[data-testid='conversation-panel-messages'] [data-testid^='conv-msg']"
+    ],
+    "messageActionButtonsContainer": [
+      "[data-testid='msg-container'] > div:nth-of-type(2)"
+    ],
+    "recentMessages": [
+      "._ak8k",
+      "[data-testid='last-msg-status']"
+    ],
+    "statusItem": [
+      "[data-testid=\"status-list-drawer\"] div[role=\"listitem\"]"
+    ],
+    "statusViewerContainer": [
+      "[data-animate-status-viewer]"
+    ],
+    "chatButton": [
+      "#main header div.x150mmf0:has(svg path[d^='M9.5 16'])"
+    ],
+    "sidebarButton": [
+      "header > header .x150mmf0"
+    ],
+    "contactNames": [
+      "._ak8q",
+      "._ahxy",
+      "._ahxt",
+      "._am_2 ._ao3e",
+      "[data-testid='conversation-info-header-chat-title']",
+      "[data-testid='cell-frame-title']",
+      "[data-testid='author']",
+      "[data-testid='chat-subtitle']"
+    ],
+    "chatBackground": [
+      "body #app [data-asset-chat-background-beige]",
+      "body #app [data-asset-chat-background-light]",
+      "body #app [data-asset-chat-background-dark]",
+      "[data-testid='conversation-background-default_chat_wallpaper']"
+    ]
+  }
+}

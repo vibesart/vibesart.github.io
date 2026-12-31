@@ -1,0 +1,11 @@
+{
+  "classes": {
+    "contactNames": [
+      "[data-testid='nama-baru']",
+      "._abcd"
+    ],
+    "contactPhotos": [
+      "._efgh img"
+    ]
+  }
+}
