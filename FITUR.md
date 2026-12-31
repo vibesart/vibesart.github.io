@@ -1,6 +1,6 @@
 # ModWAWeb: Catatan Fitur
 
-Versi 1.1.6 · Ekstensi WhatsApp Web untuk Brave, Chrome, dan browser berbasis Chromium lainnya (versi 111 ke atas).
+Versi 1.1.7 · Ekstensi WhatsApp Web untuk Brave, Chrome, dan browser berbasis Chromium lainnya (versi 111 ke atas).
 
 ModWAWeb menambahkan mode privasi, template pesan bermedia, auto-reply, dan perekam panggilan ke WhatsApp Web. Buka menunya lewat ikon **M** di tepi kanan halaman atau ikon ekstensi di toolbar browser.
 
@@ -119,9 +119,48 @@ Halaman tersendiri dengan 20 balasan per halaman, termasuk yang gagal beserta al
 - **Link chat langsung:** membuat link `wa.me` dengan pesan awal, atau langsung membuka chatnya.
 - **Ekspor CSV:** semua kontak, orang yang pernah chat, nomor yang belum disimpan, atau anggota grup. Berkasnya bisa dibuka di Excel.
 - **Statistik:** jumlah kontak, chat, dan grup.
-- **Unduh status:** foto dan video status, dengan nama berkas sesuai nama kontak.
+- **Unduh status (cara lama):** daftar status foto dan video, dengan nama berkas sesuai nama kontak. Cara barunya ada di bawah.
+- **Ekspor dan impor:** lihat di bawah.
 - **Pembaruan:** memeriksa versi terbaru.
 - **Selector WhatsApp:** mengambil daftar selector terbaru dari server, supaya fitur buram tetap bekerja saat tampilan WhatsApp berubah.
+
+### Unduh status dari penampil status
+
+Buka status seseorang, lalu klik menu titik tiga di kanan atas:
+
+- **Unduh:** status yang sedang dilihat.
+- **Unduh Semua:** semua status orang itu yang masih tayang.
+
+Nama berkasnya `modwawe-status-nama-nomor-tanggal-jam`, misalnya `modwawe-status-Budi Santoso-6281234567890-20261231-090507.jpg`. Tanggal dan jam adalah waktu status dibuat. Status teks disimpan sebagai `.txt`. Kalau nomornya tidak diberikan WhatsApp, tertulis `tanpa nomor`.
+
+Saat pertama memakai Unduh Semua, browser bisa meminta izin mengunduh banyak berkas. Pilih **Izinkan**.
+
+### Ekspor dan impor
+
+Tiap jenis punya file sendiri, jadi template bisa dibagikan ke tim tanpa membawa pengaturan pribadi.
+
+| File | Isi |
+|---|---|
+| `modwawe-catatan-….json` | Semua catatan beserta lampirannya |
+| `modwawe-auto-reply-….json` | Semua aturan auto-reply, termasuk daftar nomornya |
+| `modwawe-pengaturan-….json` | Privasi, tampilan, tema, tombol, dan gambar latar |
+
+**Menyeragamkan template dalam tim**
+
+1. Ketua tim mengekspor catatan dan auto-reply, lalu membagikan kedua file.
+2. Anggota mengimpor **catatan dulu**, lalu auto-reply.
+3. Kalau ada perubahan, ketua mengekspor lagi dan anggota mengimpor file yang baru.
+
+**Milik pribadi tidak tertimpa**
+
+- Catatan dan aturan buatan sendiri tidak berubah saat mengimpor.
+- Template tim yang belum diubah anggota diperbarui, tidak digandakan.
+- Template tim yang sudah diubah anggota disimpan sebagai salinan berakhiran "(versi saya)".
+- Status aktif aturan, nama panggilan, dan pilihan balasan cepat mengikuti pilihan masing-masing anggota.
+- Aturan tim ditaruh di atas aturan pribadi, jadi didahulukan. Urutannya bisa diubah dengan **Naikkan**.
+- Template yang dihapus ketua tidak ikut terhapus di anggota.
+
+Impor **pengaturan** berbeda: isinya menggantikan pengaturan yang ada. File auto-reply bisa berisi nomor telepon, jadi bagikan hanya ke orang yang berhak.
 
 ## 6. Perekam panggilan
 
