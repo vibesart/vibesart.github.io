@@ -1,9 +1,10 @@
 {
-  "version": "1.1.5",
-  "url": "https://vibesart.github.io/modwawe-1.1.5.zip",
+  "version": "1.1.6",
+  "url": "https://vibesart.github.io/modwawe-1.1.6.zip",
   "notes": [
     "Auto-reply: opsi Kecuali Nomor dan Nomor Tertentu",
     "Riwayat balasan punya halaman sendiri, bisa dihapus satu per satu atau semua",
-    "Pemberitahuan bila ada versi baru"
+    "Pemberitahuan bila ada versi baru",
+    "Auto-reply grup: opsi Hanya jika saya disebut (tag @, nama panggilan, atau membalas pesan Anda)"
   ]
 }
